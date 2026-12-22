@@ -18,7 +18,7 @@ not.
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots, and fixes the real findings. |
 | `modernize` | "modernize" | Rebases an old PR and decides if it should still exist. |
 | `catch-up` | "catch up" | Gets you back into an old thread: drops and cleans up obsolete work, or modernizes it and summarizes where it stands. |
-| `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
+| `leaving-pr-comments` | (automatic) | Writes comments in your voice, with no AI attribution. |
 
 Some skills call others. Install the ones they need too:
 
